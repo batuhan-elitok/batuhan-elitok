@@ -1,14 +1,16 @@
+<a id="top"></a>
+
 [🇬🇧 English](#english) · [🇹🇷 Türkçe](#turkce)
 
 <p align="center">
-  <img src="assets/hero.svg" width="846" alt="Batuhan Elitok — FPGA, Post-Quantum Hardware Cryptography & Local AI Tooling (MCP)">
+  <a href="#top"><img src="assets/hero.svg" width="100%" alt="Batuhan Elitok — FPGA, Post-Quantum Hardware Cryptography & Local AI Tooling (MCP)"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/batuhan-elitok/Chip_Design/actions/workflows/ci.yml"><img src="https://github.com/batuhan-elitok/Chip_Design/actions/workflows/ci.yml/badge.svg" alt="Chip Design Hardware CI"></a>
+  <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/actions/workflows/ci.yml"><img src="https://github.com/batuhan-elitok/Hardware-Cryptography/actions/workflows/ci.yml/badge.svg" alt="Hardware Cryptography CI"></a>
   <a href="https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml"><img src="https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml/badge.svg" alt="Second Brain CI"></a>
   <a href="https://www.linkedin.com/in/batuhan-elitok-9b352041b/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"></a>
-  <a href="https://www.subuasic.org/"><img src="https://img.shields.io/badge/SUBÜ%20ASIC-0D1117?style=flat&logo=github&logoColor=2DD4BF" alt="SUBÜ ASIC"></a>
+  <a href="https://www.subuasic.org/"><img src="https://img.shields.io/badge/subuasic.org-0D1117?style=flat&logo=google-chrome&logoColor=2DD4BF" alt="SUBÜ ASIC Website"></a>
 </p>
 
 ---
@@ -18,27 +20,52 @@
 
 Computer Engineering student at **Sakarya University of Applied Sciences (SUBÜ)** and management team member at [**SUBÜ ASIC**](https://github.com/subu-asic-community) (Chip Design & Edge AI Community).
 
-I build and verify digital RTL architectures for post-quantum hardware cryptography and FPGA/ASIC systems, alongside zero-dependency local AI tooling.
+I design and verify FPGA/ASIC hardware cryptography cores for post-quantum security alongside zero-dependency local AI developer tooling and community web platforms.
 
-### Featured Systems
+---
 
-<sub>Each card renders verified post-route hardware or CI metrics directly from local SVG assets. Click any card to inspect the repository.</sub>
+### Chip Design
+
+#### Hardware Cryptography · [`Hardware-Cryptography`](https://github.com/batuhan-elitok/Hardware-Cryptography)
+
+<sub>CNSA 2.0 post-quantum and symmetric RTL cores verified with Vivado XSim, OpenSSL 3.5+, NIST ACVP, and Basys 3 / Kintex-7 post-route bitstreams. Click any card to open the core.</sub>
 
 <p align="center">
-  <a href="https://github.com/batuhan-elitok/Chip_Design/tree/main/PolyCrypto"><img src="assets/card_polycrypto.svg" width="420" alt="PolyCrypto ML-KEM-1024 — 10,942 LUTs at 100 MHz on Basys 3"></a>
-  <a href="https://github.com/batuhan-elitok/Chip_Design/tree/main/PQC_Hybrid_CNSA2"><img src="assets/card_pqc_hybrid.svg" width="420" alt="PQC Hybrid CNSA 2.0 — ML-KEM-1024 coupled to AES-256-GCM over an isolated 256-bit internal key channel"></a>
-  <a href="https://github.com/batuhan-elitok/Chip_Design"><img src="assets/card_aead_cores.svg" width="420" alt="AEAD & Pipelined Cores — AES-256-GCM, AES-128 Pipelined, ChaCha20-Poly1305"></a>
-  <a href="https://github.com/batuhan-elitok/PolyOffice-Second-Brain"><img src="assets/card_second_brain.svg" width="420" alt="PolyOffice Second Brain — Zero-dependency shared MCP memory server for Codex and Antigravity"></a>
+  <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/ML_DSA_87"><img src="assets/card_mldsa87.svg" width="48%" alt="ML-DSA-87 FIPS 204 — 11,867 LUTs, 2 DSPs at 100 MHz on Basys 3"></a>
+  <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/PolyCrypto"><img src="assets/card_polycrypto.svg" width="48%" alt="PolyCrypto ML-KEM-1024 — 10,942 LUTs at 100 MHz on Basys 3"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/PQC_Hybrid_CNSA2"><img src="assets/card_pqc_hybrid.svg" width="48%" alt="PQC Hybrid CNSA 2.0 — ML-KEM-1024 coupled to AES-256-GCM at 100 MHz"></a>
+  <a href="https://github.com/batuhan-elitok/Hardware-Cryptography"><img src="assets/card_aead_cores.svg" width="48%" alt="AEAD & Pipelined Cores — AES-256-GCM, AES-128 Pipelined, ChaCha20-Poly1305"></a>
 </p>
 
-### Focus Areas
+---
 
-- **FPGA & ASIC RTL Design** — Synchronous datapaths, BRAM/DSP-balanced architectures, post-route timing closure
-- **Hardware Cryptography** — Post-Quantum Cryptography (NIST FIPS 203 ML-KEM-1024), Authenticated Encryption (AES-256-GCM, ChaCha20-Poly1305), Pipelined AES-128
-- **Verification** — SystemVerilog testbenches, Vivado XSim & Icarus Verilog regression, Verilator linting, golden-model & OpenSSL cross-verification
-- **Local AI Tooling** — Zero-dependency MCP servers, Obsidian PARA + SQLite FTS5 memory graphs, portable `SKILL.md` agent workflows
+### AI Tooling & Agent Systems
 
-### Toolchain
+#### Shared Local Memory & Workflows · [`PolyOffice-Second-Brain`](https://github.com/batuhan-elitok/PolyOffice-Second-Brain)
+
+<p align="center">
+  <a href="https://github.com/batuhan-elitok/PolyOffice-Second-Brain"><img src="assets/card_second_brain_wide.svg" width="100%" alt="PolyOffice Second Brain — Zero-dependency local MCP memory server"></a>
+</p>
+
+---
+
+### Web & Community Engineering
+
+#### Official Community Platform · [`subuasic.org`](https://www.subuasic.org/)
+
+<p align="center">
+  <a href="https://www.subuasic.org/"><img src="assets/card_subu_asic_web.svg" width="100%" alt="SUBÜ ASIC Official Website — Built by Batuhan Elitok"></a>
+</p>
+
+---
+
+### Focus Areas & Toolchain
+
+- **Chip Design & Hardware Cryptography** — NIST FIPS 203 (`ML-KEM-1024`), NIST FIPS 204 (`ML-DSA-87`), CNSA 2.0 hybrid systems, `AES-256-GCM`, `AES-128`, `ChaCha20-Poly1305`, post-route timing closure
+- **Verification** — SystemVerilog testbenches, Vivado XSim, Icarus Verilog, Verilator, OpenSSL 3.5+, NIST ACVP/KAT
+- **AI Tooling & Web** — Pure-Python MCP servers, SQLite FTS5 + Obsidian PARA knowledge graphs, portable `SKILL.md` / `/humanize` workflows, production community web engineering
 
 `Verilog` · `SystemVerilog` · `AMD Vivado / XSim` · `Icarus Verilog` · `Verilator` · `Python` · `C` · `OpenSSL` · `GitHub Actions`
 
@@ -49,25 +76,26 @@ I build and verify digital RTL architectures for post-quantum hardware cryptogra
 
 **Sakarya Uygulamalı Bilimler Üniversitesi (SUBÜ)** Bilgisayar Mühendisliği öğrencisi ve [**SUBÜ ASIC**](https://github.com/subu-asic-community) (Çip Tasarımı ve Uç Yapay Zeka Topluluğu) yönetim kurulu üyesi.
 
-Kuantum sonrası donanım kriptografisi ve FPGA/ASIC mimarileri için uçtan uca doğrulanmış sayısal RTL tasarımları ile sıfır dış bağımlılıklı yerel yapay zeka geliştirici araçları geliştiriyorum.
+Kuantum sonrası donanım kriptografisi ve FPGA/ASIC mimarileri için uçtan uca doğrulanmış sayısal RTL tasarımları, sıfır bağımlılıklı yerel yapay zeka araçları ve topluluk web platformları geliştiriyorum.
 
-### Çalışma Alanları
+### 1. Çip Tasarımı → Donanım Kriptografisi ([`Hardware-Cryptography`](https://github.com/batuhan-elitok/Hardware-Cryptography))
 
-- **FPGA ve ASIC RTL Tasarımı** — Senkron veri yolları, BRAM/DSP dengeli mimariler, sentez sonrası (post-route) zamanlama kapanışı
-- **Donanım Kriptografisi** — Kuantum Sonrası Kriptografi (NIST FIPS 203 ML-KEM-1024), Kimlik Doğrulamalı Şifreleme (AES-256-GCM, ChaCha20-Poly1305), Boru Hatlı AES-128
-- **Doğrulama** — SystemVerilog testbench'leri, Vivado XSim ve Icarus Verilog regresyonları, Verilator lint, referans model ve OpenSSL çapraz doğrulaması
-- **Yerel Yapay Zeka Araçları** — Sıfır bağımlılıklı MCP sunucuları, Obsidian PARA + SQLite FTS5 hafıza kasaları, taşınabilir `SKILL.md` ajan iş akışları
-
-### Öne Çıkan Projeler
-
-| Proje / Modül | Özet | Doğrulama & Durum |
+| Çekirdek / Sistem | Mimari | Doğrulama & Post-Route PPA |
 |---|---|---|
-| [**PolyCrypto (ML-KEM-1024)**](https://github.com/batuhan-elitok/Chip_Design/tree/main/PolyCrypto) | NIST FIPS 203 / CNSA 2.0 birleşik BRAM motoru (KeyGen, Encaps, Decaps), 4 aşamalı Barrett boru hattı ve paralel sıfırlama | XSim (10/10) · OpenSSL 3.5.4 · ACVP · Basys 3 (**10.942 LUT @ 100 MHz**, 0,264 W) |
-| [**PQC Hybrid CNSA 2.0**](https://github.com/batuhan-elitok/Chip_Design/tree/main/PQC_Hybrid_CNSA2) | İzole dahili 256-bit gizli anahtar kanalı ve `sys_zeroize` ile bağlı `ML-KEM-1024 + AES-256-GCM` hibrit donanım sistemi | Uçtan Uca XSim (7/7) · OpenSSL 3.5.4 · Basys 3 (**13.316 LUT / %64,02 @ 100 MHz**, 0,258 W) |
-| [**AES-256-GCM**](https://github.com/batuhan-elitok/Chip_Design/tree/main/AES-256-GCM) | Yinelemeli 14 turlu AES-256 + Radix-16 GHASH, 128-bit AXI-Stream, sabit zamanlı etiket doğrulama | OpenSSL 3.5.4 · NIST KAT · XSim · Basys 3 (**2.476 LUT @ 100 MHz**) |
-| [**AES-128 Pipelined**](https://github.com/batuhan-elitok/Chip_Design/tree/main/AES-128-Pipelined-Hardware-Accelerator) | 20 aşamalı boru hatlı AES-128 hızlandırıcı, AXI-Stream ve FIFO akış kontrolü | XSim (4/4) · Kintex-7 OOC (**2.493 LUT @ 100 MHz**, ~183 MHz Fmax, 12,8 Gbit/s tepe) |
-| [**ChaCha20-Poly1305**](https://github.com/batuhan-elitok/Chip_Design/tree/main/ChaCha20_Poly1305) | RFC 8439 FPGA AEAD çekirdeği ve Basys 3 UART üst modülü | XSim (11/11) · Golden Model (6/6) · Basys 3 Tam Sistem (**6.646 LUT @ 75 MHz**) |
-| [**PolyOffice Second Brain (MCP)**](https://github.com/batuhan-elitok/PolyOffice-Second-Brain) | Codex, Antigravity ve diğer MCP istemcileri arasında paylaşılan, sıfır `pip` bağımlılıklı Obsidian PARA + SQLite FTS5 hafıza sunucusu ve `/humanize` / `SKILL.md` şablonları | Python 3.10 & 3.12 CI · MIT · `v1.0.0` |
+| [**ML-DSA-87 (FIPS 204)**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/ML_DSA_87) | CNSA 2.0 / NIST Seviye 5 birleşik BRAM imza motoru (KeyGen, Sign, Verify), 2-DSP Solinas çarpıcı ve USB-UART bitstream | XSim (9/9) · ACVP · OpenSSL 3.5+ · Basys 3 (**11.867 LUT @ 100 MHz**, 2 DSP, 0 DRC) |
+| [**PolyCrypto (ML-KEM-1024)**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/PolyCrypto) | NIST FIPS 203 birleşik BRAM motoru (KeyGen, Encaps, Decaps), 4 aşamalı Barrett boru hattı ve paralel sıfırlama | XSim (10/10) · OpenSSL 3.5.4 · ACVP · Basys 3 (**10.942 LUT @ 100 MHz**, 0,264 W) |
+| [**PQC Hybrid CNSA 2.0**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/PQC_Hybrid_CNSA2) | İzole 256-bit gizli anahtar kanallı `ML-KEM-1024 + AES-256-GCM` hibrit donanım sistemi ve USB-UART kart sarmalayıcısı | Çekirdek + UART XSim (14/14) · Basys 3 (**14.220 LUT @ 100 MHz**, 0,295 W) |
+| [**AES-256-GCM**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/AES-256-GCM) | 14 turlu AES-256 + Radix-16 GHASH, 128-bit AXI-Stream ve sabit zamanlı etiket doğrulama | OpenSSL 3.5.4 · NIST KAT · XSim · Basys 3 (**2.476 LUT @ 100 MHz**) |
+| [**AES-128 Pipelined**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/AES-128-Pipelined-Hardware-Accelerator) | 20 aşamalı boru hatlı AES-128 hızlandırıcı, AXI-Stream ve FIFO akış kontrolü | XSim (4/4) · Kintex-7 OOC (**2.493 LUT @ 100 MHz**, 12,8 Gbit/s tepe) |
+| [**ChaCha20-Poly1305**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/ChaCha20_Poly1305) | RFC 8439 FPGA AEAD çekirdeği ve Basys 3 UART üst modülü | XSim (11/11) · Golden Model (6/6) · Basys 3 Tam Sistem (**6.646 LUT @ 75 MHz**) |
+
+### 2. Yapay Zeka Araçları & Ajan Sistemleri ([`PolyOffice-Second-Brain`](https://github.com/batuhan-elitok/PolyOffice-Second-Brain))
+
+- Codex, Antigravity ve diğer MCP istemcileri arasında **Obsidian uyumlu PARA + `[[wikilink]]` + SQLite FTS5** hafıza kasasını eşzamanlı paylaşan, sıfır `pip` bağımlılıklı yerel MCP sunucusu, gizli veri koruması (`data_guard`) ve taşınabilir `SKILL.md` / `/humanize` / `naber-hi` iş akışları (`MIT · Python 3.10 & 3.12 CI`).
+
+### 3. Web & Topluluk Mühendisliği ([`subuasic.org`](https://www.subuasic.org/))
+
+- **SUBÜ ASIC Resmi Web Platformu:** Sakarya Uygulamalı Bilimler Üniversitesi Çip Tasarımı ve Uç Yapay Zeka Topluluğu'nun projelerini, eğitimlerini ve ekip portföyünü barındıran canlı web platformunun tasarımı ve geliştirilmesi.
 
 ### Araç Seti
 
