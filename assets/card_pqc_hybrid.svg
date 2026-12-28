@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" fill="none" role="img" aria-label="PQC Hybrid CNSA 2.0 — ML-KEM-1024 coupled to AES-256-GCM over isolated internal key channel">
+  <defs>
+    <linearGradient id="cardBg2" x1="0" y1="0" x2="420" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0F1623"/>
+    </linearGradient>
+    <marker id="arrowC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <style>
+    .key-stream {
+      stroke-dasharray: 8 6;
+      animation: stream 1.8s linear infinite;
+    }
+    .zeroize-rail {
+      stroke-dasharray: 5 5;
+      animation: rail 3.5s linear infinite;
+    }
+    .packet {
+      animation: moveDot 2.2s ease-in-out infinite;
+    }
+    @keyframes stream {
+      from { stroke-dashoffset: 28; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes rail {
+      from { stroke-dashoffset: 20; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes moveDot {
+      0% { transform: translateX(0px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(88px); opacity: 0; }
+    }
+  </style>
+
+  <rect width="420" height="236" rx="12" fill="url(#cardBg2)"/>
+  <rect x="0.75" y="0.75" width="418.5" height="234.5" rx="11.5" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="22" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">PQC Hybrid CNSA 2.0</text>
+  <text x="398" y="33" text-anchor="end" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Open ↗</text>
+  <text x="22" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Hardware-coupled ML-KEM-1024 + AES-256-GCM</text>
+
+  <!-- Left Core: ML-KEM-1024 -->
+  <rect x="22" y="76" width="134" height="66" rx="8" fill="#111827" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="89" y="102" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">ML-KEM-1024</text>
+  <text x="89" y="120" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">secure_wrapper</text>
+  <text x="89" y="134" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">FIPS 203</text>
+
+  <!-- Animated Isolated Key Channel -->
+  <line x1="156" y1="109" x2="258" y2="109" stroke="#1E3A5F" stroke-width="3"/>
+  <line class="key-stream" x1="156" y1="109" x2="258" y2="109" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowC)"/>
+  <circle class="packet" cx="164" cy="109" r="3.5" fill="#7DD3FC"/>
+  <rect x="166" y="84" width="88" height="17" rx="4" fill="#0B1322" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="210" y="96" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">256-bit key</text>
+  <text x="210" y="128" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">isolated bus</text>
+
+  <!-- Right Core: AES-256-GCM -->
+  <rect x="264" y="76" width="134" height="66" rx="8" fill="#111827" stroke="#475569" stroke-width="1.4"/>
+  <text x="331" y="102" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">AES-256-GCM</text>
+  <text x="331" y="120" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Radix-16 GHASH</text>
+  <text x="331" y="134" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">128-bit AXI-S</text>
+
+  <!-- Zeroize Rail -->
+  <path class="zeroize-rail" d="M 89 142 V 168 H 331 V 142" stroke="#F59E0B" stroke-width="1.3" fill="none"/>
+  <rect x="132" y="158" width="156" height="19" rx="4" fill="#0D1117" stroke="#78350F" stroke-width="1"/>
+  <text x="210" y="171" text-anchor="middle" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">sys_zeroize · watchdog</text>
+
+  <!-- Footer -->
+  <line x1="22" y1="196" x2="398" y2="196" stroke="#21262D" stroke-width="1"/>
+  <text x="22" y="216" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">13,316 LUTs (64%) · 100 MHz · XSim 7/7</text>
+  <text x="398" y="216" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">0.258 W</text>
+</svg>

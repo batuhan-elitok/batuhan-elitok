@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="236" viewBox="0 0 420 236" fill="none" role="img" aria-label="PolyOffice Second Brain — Zero-dependency shared MCP memory server for Codex and Antigravity">
+  <defs>
+    <linearGradient id="cardBg4" x1="0" y1="0" x2="420" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0D1A1F"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .edge-flow {
+      stroke-dasharray: 6 5;
+      animation: edge 2.4s linear infinite;
+    }
+    .hub-ring {
+      animation: ring 3s ease-in-out infinite;
+      transform-origin: 210px 130px;
+    }
+    @keyframes edge {
+      from { stroke-dashoffset: 22; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes ring {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <rect width="420" height="236" rx="12" fill="url(#cardBg4)"/>
+  <rect x="0.75" y="0.75" width="418.5" height="234.5" rx="11.5" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="22" y="34" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">PolyOffice Second Brain</text>
+  <text x="398" y="33" text-anchor="end" fill="#2DD4BF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Open ↗</text>
+  <text x="22" y="54" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Shared zero-dependency MCP memory &amp; portable skills</text>
+
+  <!-- Animated Graph Edges -->
+  <g stroke-width="1.5">
+    <line class="edge-flow" x1="94" y1="96" x2="174" y2="122" stroke="#2DD4BF"/>
+    <line class="edge-flow" x1="94" y1="162" x2="174" y2="138" stroke="#2DD4BF"/>
+    <line class="edge-flow" x1="246" y1="122" x2="322" y2="96" stroke="#60A5FA"/>
+    <line class="edge-flow" x1="246" y1="138" x2="322" y2="162" stroke="#60A5FA"/>
+  </g>
+
+  <!-- Left Client Nodes -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+    <rect x="22" y="79" width="84" height="32" rx="7" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="64" y="99" text-anchor="middle" fill="#E2E8F0">Codex</text>
+
+    <rect x="22" y="147" width="84" height="32" rx="7" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="64" y="167" text-anchor="middle" fill="#E2E8F0">AGY</text>
+
+    <!-- Center Hub: MCP + FTS5 -->
+    <rect class="hub-ring" x="150" y="102" width="120" height="56" rx="10" fill="none" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="4"/>
+    <rect x="154" y="106" width="112" height="48" rx="8" fill="#0F1F24" stroke="#2DD4BF" stroke-width="1.5"/>
+    <text x="210" y="126" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700">MCP · FTS5</text>
+    <text x="210" y="143" text-anchor="middle" fill="#2DD4BF" font-size="9.5">SQLite WAL</text>
+
+    <!-- Right Vault / Skills Nodes -->
+    <rect x="306" y="79" width="92" height="32" rx="7" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="352" y="99" text-anchor="middle" fill="#CBD5E1">PARA Vault</text>
+
+    <rect x="306" y="147" width="92" height="32" rx="7" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="352" y="167" text-anchor="middle" fill="#93C5FD">/humanize</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="22" y1="196" x2="398" y2="196" stroke="#21262D" stroke-width="1"/>
+  <text x="22" y="216" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">0 pip deps · Obsidian · SKILL.md</text>
+  <text x="398" y="216" text-anchor="end" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">MIT · v1.0</text>
+</svg>
