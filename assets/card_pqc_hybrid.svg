@@ -72,6 +72,6 @@
 
   <!-- Footer -->
   <line x1="22" y1="196" x2="398" y2="196" stroke="#21262D" stroke-width="1"/>
-  <text x="22" y="216" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">13,316 LUTs (64%) · 100 MHz · XSim 7/7</text>
-  <text x="398" y="216" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">0.258 W</text>
+  <text x="22" y="216" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">14,220 LUTs · 100 MHz UART · XSim 14/14</text>
+  <text x="398" y="216" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">0.295 W</text>
 </svg>
