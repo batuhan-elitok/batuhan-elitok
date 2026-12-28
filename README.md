@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/actions/workflows/ci.yml"><img src="https://github.com/batuhan-elitok/Hardware-Cryptography/actions/workflows/ci.yml/badge.svg" alt="Hardware Cryptography CI"></a>
   <a href="https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml"><img src="https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml/badge.svg" alt="Second Brain CI"></a>
-  <a href="https://www.linkedin.com/in/batuhan-elitok-9b352041b/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"></a>
-  <a href="https://www.subuasic.org/"><img src="https://img.shields.io/badge/subuasic.org-0D1117?style=flat&logo=google-chrome&logoColor=2DD4BF" alt="SUBÜ ASIC Website"></a>
+  <a href="https://www.linkedin.com/in/batuhan-elitok-9b352041b/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0D1117?style=flat&labelColor=161B22&color=0284C7" alt="LinkedIn"></a>
+  <a href="https://www.subuasic.org/"><img src="https://img.shields.io/badge/SUBÜ%20ASIC-subuasic.org-0D1117?style=flat&labelColor=161B22&color=0D9488" alt="SUBÜ ASIC Website"></a>
 </p>
 
 Computer Engineering student at **Sakarya University of Applied Sciences (SUBÜ)** and management team member at [**SUBÜ ASIC**](https://github.com/subu-asic-community) (Chip Design & Edge AI Community). I design and verify FPGA/ASIC hardware cryptography cores for post-quantum security alongside zero-dependency local AI developer tooling and community web platforms.
