@@ -30,6 +30,12 @@ Focused on digital RTL design, hardware cryptography, post-quantum security, and
 | [**AES-128 Pipelined**](https://github.com/batuhan-elitok/Chip_Design/tree/main/AES-128-Pipelined-Hardware-Accelerator) | 20-stage fully pipelined AES-128 accelerator with AXI-Stream & FIFO flow control | XSim (4/4) · Kintex-7 OOC (**2,493 LUTs @ 100 MHz**, ~183 MHz Fmax, 12.8 Gbit/s peak) |
 | [**ChaCha20-Poly1305**](https://github.com/batuhan-elitok/Chip_Design/tree/main/ChaCha20_Poly1305) | RFC 8439 FPGA AEAD core with Basys 3 UART top-level wrapper | XSim (11/11) · Golden Model (6/6) · Basys 3 Full-System (**6,646 LUTs @ 75 MHz**) |
 
+### AI Tooling ([`PolyOffice-Second-Brain`](https://github.com/batuhan-elitok/PolyOffice-Second-Brain))
+
+[![CI](https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml/badge.svg)](https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml)
+
+- **Local-First Shared Second Brain MCP:** Pure Python stdlib stdio MCP server sharing an Obsidian-compatible PARA + `[[wikilink]]` + SQLite FTS5 memory vault across Codex, Antigravity, and other MCP clients with strict global/project isolation, credential guards, and portable `SKILL.md` / `/humanize` workflows.
+
 ### Toolchain
 
 `Verilog` · `SystemVerilog` · `AMD Vivado / XSim` · `Icarus Verilog` · `Verilator` · `Python` · `C` · `OpenSSL` · `GitHub Actions`
@@ -61,6 +67,12 @@ Sayısal RTL tasarımı, donanım kriptografisi, kuantum sonrası güvenlik ve F
 | [**AES-256-GCM**](https://github.com/batuhan-elitok/Chip_Design/tree/main/AES-256-GCM) | Yinelemeli 14 turlu AES-256 + Radix-16 GHASH, 128-bit AXI-Stream, sabit zamanlı etiket doğrulama | OpenSSL 3.5.4 · NIST KAT · XSim · Basys 3 (**2.476 LUT @ 100 MHz**) |
 | [**AES-128 Pipelined**](https://github.com/batuhan-elitok/Chip_Design/tree/main/AES-128-Pipelined-Hardware-Accelerator) | 20 aşamalı boru hatlı AES-128 hızlandırıcı, AXI-Stream ve FIFO akış kontrolü | XSim (4/4) · Kintex-7 OOC (**2.493 LUT @ 100 MHz**, ~183 MHz Fmax, 12,8 Gbit/s tepe) |
 | [**ChaCha20-Poly1305**](https://github.com/batuhan-elitok/Chip_Design/tree/main/ChaCha20_Poly1305) | RFC 8439 FPGA AEAD çekirdeği ve Basys 3 UART üst modülü | XSim (11/11) · Golden Model (6/6) · Basys 3 Tam Sistem (**6.646 LUT @ 75 MHz**) |
+
+### Yapay Zeka Araçları ([`PolyOffice-Second-Brain`](https://github.com/batuhan-elitok/PolyOffice-Second-Brain))
+
+[![CI](https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml/badge.svg)](https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml)
+
+- **Yerel ve Paylaşımlı 2. Beyin MCP:** Saf Python standart kütüphanesiyle yazılmış, Codex, Antigravity ve diğer MCP istemcileri arasında Obsidian uyumlu PARA + `[[wikilink]]` + SQLite FTS5 hafıza kasasını eşzamanlı paylaşan, gizli bilgi korumalı ve taşınabilir `SKILL.md` / `/humanize` iş akışı destekli MCP sunucusu.
 
 ### Araç Seti
 
