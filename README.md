@@ -50,7 +50,7 @@ Computer Engineering student at **Sakarya University of Applied Sciences (SUBÜ)
   <a href="https://github.com/batuhan-elitok/PolyOffice-Studio"><img src="assets/card_polyoffice_studio_wide.svg" width="100%" alt="PolyOffice Studio — Local-first, zero-dependency multi-AI desktop workspace for Windows"></a>
 </p>
 
-Zero-dependency Windows desktop studio uniting **Gemini, Antigravity, Codex, Claude, and local Ollama / LM Studio** models with multi-account auto-failover, **Parallel DAG Multi-Agent Teams**, a **Universal PC Agent with 1-click Undo**, an embedded **Obsidian-compatible Second Brain**, Windows DPAPI key vault, and optional LAN/mobile companion access — verified by **1,261 offline automated tests** (`GPL-3.0`).
+Zero-dependency Windows desktop studio uniting **Antigravity, Codex, Claude, Gemini, and local Ollama / LM Studio** models with multi-account auto-failover, **Parallel DAG Multi-Agent Teams**, a **Universal PC Agent with 1-click Undo**, an embedded **Obsidian-compatible Second Brain**, Windows DPAPI key vault, and optional LAN/mobile companion access — verified by **1,261 offline automated tests** (`GPL-3.0`).
 
 ### Shared Local Memory & Portable Workflows · [`PolyOffice-Second-Brain`](https://github.com/batuhan-elitok/PolyOffice-Second-Brain)
 
