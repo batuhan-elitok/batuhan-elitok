@@ -23,7 +23,7 @@ Computer Engineering student at **Sakarya University of Applied Sciences (SUBÜ)
 <sub>Click any card below to inspect the RTL core, verification suite, and Vivado post-route reports.</sub>
 
 <p align="center">
-  <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/ML_DSA_87"><img src="assets/card_mldsa87.svg" width="48%" alt="ML-DSA-87 FIPS 204 — 11,867 LUTs, 2 DSPs at 100 MHz on Basys 3"></a>
+  <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/ML_DSA_87"><img src="assets/card_mldsa87.svg" width="48%" alt="ML-DSA-87 FIPS 204 — 11,839 LUTs, 2 DSPs at 100 MHz on Basys 3"></a>
   <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/PolyCrypto"><img src="assets/card_polycrypto.svg" width="48%" alt="PolyCrypto ML-KEM-1024 — 10,942 LUTs at 100 MHz on Basys 3"></a>
 </p>
 <p align="center">
@@ -33,8 +33,8 @@ Computer Engineering student at **Sakarya University of Applied Sciences (SUBÜ)
 
 | Core / System | Architecture | Verification & Post-Route PPA |
 |---|---|---|
-| [**ML-DSA-87 (FIPS 204)**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/ML_DSA_87) | CNSA 2.0 / NIST Level 5 unified BRAM signature engine (KeyGen, Sign, Verify), 2-DSP Solinas multiplier & USB-UART bitstream | XSim (9/9) · ACVP · OpenSSL 3.5+ · Basys 3 (**11,867 LUTs @ 100 MHz**, 2 DSP, 0 DRC) |
-| [**PolyCrypto (ML-KEM-1024)**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/PolyCrypto) | NIST FIPS 203 unified BRAM engine (KeyGen, Encaps, Decaps), 4-stage Barrett pipeline & parallel zeroization | XSim (10/10) · ACVP · OpenSSL 3.5.4 · Basys 3 (**10,942 LUTs @ 100 MHz**, 0.264 W) |
+| [**ML-DSA-87 (FIPS 204)**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/ML_DSA_87) | CNSA 2.0 / NIST Level 5 unified BRAM signature engine (KeyGen, Sign, Verify), 2-DSP Solinas multiplier, AXI4-Lite/Stream + C11 HAL & USB-UART bitstream | XSim/Icarus (10/10) · SymbiYosys Formal · ACVP · OpenSSL 3.5+ · Basys 3 (**11,839 LUTs @ 100 MHz**, WNS `+0.418 ns`, 2 DSP, 0 DRC) |
+| [**PolyCrypto (ML-KEM-1024)**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/PolyCrypto) | NIST FIPS 203 unified BRAM engine (KeyGen, Encaps, Decaps), 4-stage Barrett pipeline, AXI4-Lite/Stream + 32-bit DMA + C11 HAL & parallel zeroization | XSim/Icarus (12/12) · SymbiYosys Formal · ACVP · OpenSSL 3.5.4 · Basys 3 (**10,942 LUTs @ 100 MHz**, 0.264 W) |
 | [**PQC Hybrid CNSA 2.0**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/PQC_Hybrid_CNSA2) | `ML-KEM-1024 + AES-256-GCM` coupled over an isolated 256-bit internal key channel with `sys_zeroize` & USB-UART board wrapper | Core + UART XSim (14/14) · Basys 3 (**14,220 LUTs @ 100 MHz**, 0.295 W) |
 | [**AES-256-GCM**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/AES-256-GCM) | 14-round AES-256 + Radix-16 GHASH, 128-bit AXI-Stream & constant-time tag verify | OpenSSL 3.5.4 · NIST KAT · XSim · Basys 3 (**2,476 LUTs @ 100 MHz**) |
 | [**AES-128 Pipelined**](https://github.com/batuhan-elitok/Hardware-Cryptography/tree/main/AES-128-Pipelined-Hardware-Accelerator) | 20-stage fully pipelined AES-128 accelerator with AXI-Stream & FIFO flow control | XSim (4/4) · Kintex-7 OOC (**2,493 LUTs @ 100 MHz**, 12.8 Gbit/s peak) |
@@ -76,8 +76,8 @@ Designed and built the production web platform for **SUBÜ ASIC** (Chip Design &
 
 ## Focus Areas & Toolchain
 
-- **RTL & Hardware Security:** Synchronous datapaths, BRAM/DSP-balanced architectures, isolated secret-key channels, parallel zeroization, and post-route timing closure.
-- **Verification:** SystemVerilog testbenches, Vivado XSim & Icarus Verilog regressions, Verilator linting, and independent OpenSSL 3.5+ / NIST ACVP cross-checking.
+- **RTL & Hardware Security:** Synchronous datapaths, BRAM/DSP-balanced architectures, AXI4-Lite/Stream SoC wrappers + C11 HAL, isolated secret-key channels, parallel zeroization, and post-route timing closure.
+- **Verification:** SystemVerilog testbenches, SymbiYosys formal k-induction proofs, Vivado XSim & Icarus Verilog regressions, Verilator linting, and independent OpenSSL 3.5+ / NIST ACVP cross-checking.
 - **Local AI & Web:** Zero-dependency Python tooling, MCP integrations, portable agent skills, and clean responsive web deployments.
 
-`Verilog` · `SystemVerilog` · `AMD Vivado / XSim` · `Icarus Verilog` · `Verilator` · `Python` · `C` · `OpenSSL` · `GitHub Actions`
+`Verilog` · `SystemVerilog` · `AMD Vivado / XSim` · `SymbiYosys` · `Icarus Verilog` · `Verilator` · `Python` · `C` · `OpenSSL` · `GitHub Actions`
