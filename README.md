@@ -43,13 +43,17 @@ Computer Engineering student at **Sakarya University of Applied Sciences (SUBÜ)
 
 ## AI Tooling & Agent Systems
 
-### Shared Local Memory & Portable Workflows · [`PolyOffice-Second-Brain`](https://github.com/batuhan-elitok/PolyOffice-Second-Brain)
+### Multi-AI Desktop Studio & Shared Local Memory
 
 <p align="center">
-  <a href="https://github.com/batuhan-elitok/PolyOffice-Second-Brain"><img src="assets/card_second_brain_wide.svg" width="100%" alt="PolyOffice Second Brain — Zero-dependency local MCP memory server"></a>
+  <a href="https://github.com/batuhan-elitok/PolyOffice-Studio"><img src="assets/card_polyoffice_studio.svg" width="48%" alt="PolyOffice Studio — Zero-dependency multi-AI desktop studio for Windows with Parallel DAG Teams and 1-click Undo"></a>
+  <a href="https://github.com/batuhan-elitok/PolyOffice-Second-Brain"><img src="assets/card_second_brain.svg" width="48%" alt="PolyOffice Second Brain — Zero-dependency local MCP memory server"></a>
 </p>
 
-Pure-Python stdio **MCP server** sharing an Obsidian-compatible PARA + `[[wikilink]]` + SQLite FTS5 vault concurrently across Codex, Antigravity, and other AI clients — with built-in credential guards (`data_guard`), strict global/project scope isolation, and reusable `SKILL.md` templates (`/humanize`, `naber` / `hi`).
+| Project | Focus & Architecture | Key Capabilities |
+|---|---|---|
+| [**PolyOffice Studio**](https://github.com/batuhan-elitok/PolyOffice-Studio) | Local-first Windows multi-AI desktop workspace built on Python stdlib (`0` pip dependencies, `GPL-3.0`) | Parallel DAG Teams (Antigravity, Codex, Claude, Gemini, Ollama) · Universal Agent · 1-click Undo snapshots · shared Obsidian Second Brain |
+| [**PolyOffice Second Brain**](https://github.com/batuhan-elitok/PolyOffice-Second-Brain) | Pure-Python stdio MCP server for shared long-term agent memory (`0` pip dependencies, `GPL-3.0`) | Obsidian PARA + `[[wikilink]]` graph · SQLite FTS5 WAL · `data_guard` credential blocker · portable `SKILL.md` workflows (`/humanize`, `naber` / `hi`) |
 
 ---
 
