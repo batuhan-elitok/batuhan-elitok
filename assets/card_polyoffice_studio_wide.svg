@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="184" viewBox="0 0 846 184" fill="none" role="img" aria-label="PolyOffice Studio — Local-first, zero-dependency multi-AI desktop workspace for Windows">
+  <defs>
+    <linearGradient id="bgPoWide" x1="0" y1="0" x2="846" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#11162A"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .po-edge { stroke-dasharray: 7 5; animation: poFlow 2.2s linear infinite; }
+    .po-pulse { animation: poRing 2.8s ease-in-out infinite; }
+    @keyframes poFlow {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes poRing {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.3; }
+    }
+  </style>
+
+  <rect width="846" height="184" rx="12" fill="url(#bgPoWide)"/>
+  <rect x="0.75" y="0.75" width="844.5" height="182.5" rx="11.5" stroke="#21262D" stroke-width="1.5"/>
+
+  <!-- Left Info Column -->
+  <text x="28" y="38" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700">PolyOffice Studio (Multi-AI Workspace)</text>
+  <text x="28" y="62" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Local-first desktop studio for Gemini, Codex, Claude &amp; Ollama.</text>
+
+  <!-- Feature Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">
+    <rect x="28" y="84" width="106" height="26" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+    <text x="81" y="101" text-anchor="middle" fill="#60A5FA" font-weight="600">0 pip deps</text>
+
+    <rect x="142" y="84" width="126" height="26" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+    <text x="205" y="101" text-anchor="middle" fill="#CBD5E1">Parallel DAG</text>
+
+    <rect x="276" y="84" width="136" height="26" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+    <text x="344" y="101" text-anchor="middle" fill="#A78BFA">1,261 Tests</text>
+  </g>
+
+  <text x="28" y="148" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Agent + 1-Click Undo · DPAPI Vault · 2nd Brain · GPL-3.0</text>
+
+  <!-- Right Live Multi-Agent DAG Graph -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+    <text x="818" y="34" text-anchor="end" fill="#60A5FA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Open ↗</text>
+
+    <!-- Edges -->
+    <line class="po-edge" x1="554" y1="110" x2="612" y2="74" stroke="#60A5FA" stroke-width="1.5"/>
+    <line class="po-edge" x1="554" y1="110" x2="612" y2="110" stroke="#A78BFA" stroke-width="1.5"/>
+    <line class="po-edge" x1="554" y1="110" x2="612" y2="146" stroke="#2DD4BF" stroke-width="1.5"/>
+    <line class="po-edge" x1="704" y1="74" x2="740" y2="110" stroke="#60A5FA" stroke-width="1.4"/>
+    <line class="po-edge" x1="704" y1="110" x2="740" y2="110" stroke="#A78BFA" stroke-width="1.4"/>
+    <line class="po-edge" x1="704" y1="146" x2="740" y2="110" stroke="#2DD4BF" stroke-width="1.4"/>
+
+    <!-- Manager Node -->
+    <rect class="po-pulse" x="458" y="84" width="100" height="52" rx="10" fill="none" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="4"/>
+    <rect x="462" y="88" width="92" height="44" rx="8" fill="#0F172A" stroke="#60A5FA" stroke-width="1.5"/>
+    <text x="508" y="107" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="700">Manager</text>
+    <text x="508" y="122" text-anchor="middle" fill="#60A5FA" font-size="9">DAG Plan</text>
+
+    <!-- Specialist Nodes -->
+    <rect x="612" y="58" width="92" height="30" rx="7" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="658" y="77" text-anchor="middle" fill="#E2E8F0">Gemini</text>
+
+    <rect x="612" y="95" width="92" height="30" rx="7" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="658" y="114" text-anchor="middle" fill="#CBD5E1">Codex</text>
+
+    <rect x="612" y="132" width="92" height="30" rx="7" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+    <text x="658" y="151" text-anchor="middle" fill="#93C5FD">Ollama</text>
+
+    <!-- Output / Guard Node -->
+    <rect x="740" y="86" width="80" height="48" rx="8" fill="#0F1F24" stroke="#2DD4BF" stroke-width="1.4"/>
+    <text x="780" y="107" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="700">Diff</text>
+    <text x="780" y="122" text-anchor="middle" fill="#2DD4BF" font-size="9">+ Undo</text>
+  </g>
+</svg>

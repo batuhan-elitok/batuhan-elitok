@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/batuhan-elitok/Hardware-Cryptography/actions/workflows/ci.yml"><img src="https://github.com/batuhan-elitok/Hardware-Cryptography/actions/workflows/ci.yml/badge.svg" alt="Hardware Cryptography CI"></a>
+  <a href="https://github.com/batuhan-elitok/PolyOffice-Studio/actions/workflows/ci.yml"><img src="https://github.com/batuhan-elitok/PolyOffice-Studio/actions/workflows/ci.yml/badge.svg" alt="PolyOffice Studio CI"></a>
   <a href="https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml"><img src="https://github.com/batuhan-elitok/PolyOffice-Second-Brain/actions/workflows/ci.yml/badge.svg" alt="Second Brain CI"></a>
   <a href="https://www.linkedin.com/in/batuhan-elitok-9b352041b/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0D1117?style=flat&labelColor=161B22&color=0284C7" alt="LinkedIn"></a>
   <a href="https://www.subuasic.org/"><img src="https://img.shields.io/badge/SUBÜ%20ASIC-subuasic.org-0D1117?style=flat&labelColor=161B22&color=0D9488" alt="SUBÜ ASIC Website"></a>
@@ -42,6 +43,14 @@ Computer Engineering student at **Sakarya University of Applied Sciences (SUBÜ)
 ---
 
 ## AI Tooling & Agent Systems
+
+### Multi-Provider Local AI Desktop Workspace · [`PolyOffice-Studio`](https://github.com/batuhan-elitok/PolyOffice-Studio)
+
+<p align="center">
+  <a href="https://github.com/batuhan-elitok/PolyOffice-Studio"><img src="assets/card_polyoffice_studio_wide.svg" width="100%" alt="PolyOffice Studio — Local-first, zero-dependency multi-AI desktop workspace for Windows"></a>
+</p>
+
+Zero-dependency Windows desktop studio uniting **Gemini, Antigravity, Codex, Claude, and local Ollama / LM Studio** models with multi-account auto-failover, **Parallel DAG Multi-Agent Teams**, a **Universal PC Agent with 1-click Undo**, an embedded **Obsidian-compatible Second Brain**, Windows DPAPI key vault, and optional LAN/mobile companion access — verified by **1,261 offline automated tests** (`GPL-3.0`).
 
 ### Shared Local Memory & Portable Workflows · [`PolyOffice-Second-Brain`](https://github.com/batuhan-elitok/PolyOffice-Second-Brain)
 
